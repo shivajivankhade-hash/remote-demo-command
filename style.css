@@ -1,6 +1,18 @@
 saurabh
+<<<<<<< HEAD
 h1{
     color: "red";
     background-color: "black";
     border: 1 px solid black;
+=======
+vankhade 
+lopgin-feature, updating style.css file
+h1{
+    color: "red";
+    border: 2px solid yellow;
+}
+
+h2{
+    color: "green"
+>>>>>>> login-feature
 }
